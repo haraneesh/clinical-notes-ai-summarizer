@@ -1,7 +1,0 @@
-### Chronological Record of Vaccinations for John Doe
-
-1. **Tdap**: 2019
-2. **Influenza**: 10/12/2023
-
-### Summary
-- The patient, John Doe, has received the Tdap vaccine in 2019 and the Influenza vaccine on October 12, 2023. No other vaccines were mentioned in the narrative, and there were no vaccines offered but declined.
