@@ -1,0 +1,27 @@
+Patient: John Doe
+DOB: 01/01/1980
+Date: 12/30/2023
+
+Subjective:
+Patient presents with worsening shortness of breath and wheezing. Reports running out of Albuterol 2 days ago.
+History of Asthma and Type 2 Diabetes.
+Allergies: Penicillin (Rash), Peanuts (Anaphylaxis).
+
+Current Medications:
+1. Metformin 500mg BID
+2. Lisinopril 10mg daily
+3. Albuterol HFA 90mcg 2 puffs q4h prn (Discontinued by patient effectively)
+
+Immunizations:
+- Influenza: 10/12/2023
+- Tdap: 2019
+
+Assessment:
+Acute asthma exacerbation.
+Uncontrolled T2DM.
+
+Plan:
+1. Nebulizer treatment now.
+2. Refill Albuterol.
+3. Add Prednisone 40mg x 5 days.
+4. Check A1C.

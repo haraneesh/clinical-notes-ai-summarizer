@@ -1,0 +1,23 @@
+# TDD Plan: Allergies & Immunizations Implementation
+
+**Context**: Continuing development.
+
+**Objective**: Implement and verify `Allergies Agent` and `Immunizations Agent`.
+
+**Instructions**:
+1. **Create Test File**: Create `clinical_summarizer/tests/test_allergies_imm.py`.
+   - **Test Case 1 (Allergies)**: Input `note1.txt`. Assert "Penicillin" and "Peanuts" are found.
+   - **Test Case 2 (Reactions)**: Assert that "Rash" is associated with Penicillin and "Anaphylaxis" with Peanuts.
+   - **Test Case 3 (Immunizations)**: Assert "Influenza" and "Tdap" are found with their respective dates/years (2023, 2019).
+
+2. **Run Tests (Red)**:
+   - Run `pytest clinical_summarizer/tests/test_allergies_imm.py`.
+
+3. **Implement Logic (Green)**:
+   - Refine `src/agents.py` and `src/tasks.py` for both agents.
+   - Ensure specific formatting (e.g., "Allergen: Reaction" or dict keys).
+
+4. **Verify**:
+   - Run tests.
+
+**Definition of Done**: Allergies and Immunizations are correctly extracted with details.

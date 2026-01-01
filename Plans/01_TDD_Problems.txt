@@ -1,0 +1,28 @@
+# TDD Plan: Problems Agent Implementation
+
+**Context**: You are an expert Python developer following strict Test-Driven Development (TDD). The project structure is already set up in `clinical_summarizer/`.
+
+**Objective**: Implement and verify the `Problems Agent` which extracts diagnoses and conditions.
+
+**Instructions**:
+1. **Create Test File**: Create `clinical_summarizer/tests/test_problems.py`.
+   - Import `ClinicalSummarizer` (or specific agent logic if refactored).
+   - Use `clinical_summarizer/samples/note1.txt` as input data.
+   - **Test Case 1**: Check that "Asthma" and "Type 2 Diabetes" (or "T2DM") are present in the output list.
+   - **Test Case 2**: Ensure the output is a list of strings (e.g., ["Acute asthma exacerbation", "Uncontrolled T2DM", "History of Asthma"]).
+   - **Test Case 3 (Negative)**: Pass a text with no medical problems (e.g., "Patient is healthy.") and assert the list is empty.
+
+2. **Run Tests (Red)**:
+   - Run `pytest clinical_summarizer/tests/test_problems.py`.
+   - Confirm they fail (or result is empty/incorrect).
+
+3. **Implement Logic (Green)**:
+   - Edit `clinical_summarizer/src/agents.py` (Problems Agent definition) and `clinical_summarizer/src/tasks.py` (extract_problems task).
+   - Refine the Prompt/Backstory to ensure it outputs the exact list format required.
+   - Ensure the JSON parsing in `main.py` correctly routes this section.
+
+4. **Verify**:
+   - Run tests again. Ensure they pass.
+   - Do not break existing tests.
+
+**Definition of Done**: All test cases in `test_problems.py` pass.

@@ -1,0 +1,46 @@
+Based on the provided information for Patient John Doe, here is the extraction of current, discontinued, and modified medications, along with the SIG (directions) including route and PRN indications.
+
+### Current Medications:
+1. **Metformin**
+   - **Dosage**: 500 mg
+   - **Frequency**: BID (twice daily)
+   - **Route**: Oral
+
+2. **Lisinopril**
+   - **Dosage**: 10 mg
+   - **Frequency**: Daily
+   - **Route**: Oral
+
+### Discontinued Medications:
+1. **Albuterol HFA**
+   - **Dosage**: 90 mcg
+   - **Frequency**: 2 puffs q4h prn (Discontinued by patient effectively)
+   - **Route**: Inhalation
+
+### Modified Medications:
+- There are no medications explicitly stated as 'modified' in the provided information. However, the Albuterol is noted as discontinued by the patient, which indicates a change in its status.
+
+### SIG (Directions) Including Route and PRN Indications:
+1. **Metformin**
+   - **Directions**: 500 mg, take twice daily (BID)
+   - **Route**: Oral
+
+2. **Lisinopril**
+   - **Directions**: 10 mg, take once daily
+   - **Route**: Oral
+
+3. **Albuterol HFA** (discontinued)
+   - **Directions**: 90 mcg, 2 puffs every 4 hours as needed (q4h prn)
+   - **Route**: Inhalation
+
+4. **Prednisone** (newly added)
+   - **Directions**: 40 mg, take for 5 days
+   - **Route**: Oral
+
+### Summary:
+- **Current Medications**: Metformin, Lisinopril
+- **Discontinued Medications**: Albuterol HFA (discontinued by patient)
+- **Modified Medications**: None explicitly stated, but Albuterol's status has changed.
+- **New Medication Added**: Prednisone 40 mg for 5 days. 
+
+This mapping ensures that all medication statuses are accurately captured to prevent errors in medication management.

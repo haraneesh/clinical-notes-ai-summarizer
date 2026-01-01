@@ -1,0 +1,24 @@
+# TDD Plan: Medications Agent Implementation
+
+**Context**: You are continuing development. The Problems agent is verified. Now focus on Medications.
+
+**Objective**: Implement and verify the `Medications Agent`.
+
+**Instructions**:
+1. **Create Test File**: Create `clinical_summarizer/tests/test_medications.py`.
+   - **Test Case 1 (Attributes)**: Using `note1.txt`, assert that "Metformin", "Lisinopril", and "Albuterol" are found.
+   - **Test Case 2 (Details)**: Verify that associated details like "500mg" or "BID" are captured (either as a string or structured object).
+   - **Test Case 3 (Status)**: Verify that "Albuterol" is marked as "Discontinued" or "prn" if the text says so. Ideally, the output structure should be a list of dicts: `[{"name": "Metformin", "dosage": "500mg BID", "status": "Active"}]`.
+
+2. **Run Tests (Red)**:
+   - Run `pytest clinical_summarizer/tests/test_medications.py`.
+
+3. **Implement Logic (Green)**:
+   - Modify `src/agents.py` (Medications Agent).
+   - Modify `src/tasks.py` (extract_medications task) to explicitly request JSON or structured formatting for each med.
+   - Update `src/main.py` if parsing logic needs to handle list-of-dicts.
+
+4. **Verify**:
+   - Run tests and ensure all pass.
+
+**Definition of Done**: Medications are extracted with high recall, including dosage and status.

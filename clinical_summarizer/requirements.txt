@@ -1,0 +1,6 @@
+crewai
+langchain-ollama
+python-dotenv
+pytest
+pydantic
+PyYAML

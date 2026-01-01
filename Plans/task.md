@@ -1,0 +1,22 @@
+# Task Checklist
+
+- [x] Read Project Rules
+- [x] Create Implementation Plan
+- [x] Scaffold Project Structure (src, tests, samples)
+- [x] Implement Agents (Ollama/Athena)
+- [x] Externalize Agent Prompts (YAML)
+- [x] Implement Tasks
+- [x] Implement Main CLI
+- [x] Verify API Connection (Athena Verified)
+- [x] Create TDD Plans (Prompt Files)
+    - [x] 01_TDD_Problems.txt
+    - [x] 02_TDD_Medications.txt
+    - [x] 03_TDD_Allergies_Imm.txt
+    - [x] 04_TDD_Master_Synthesis.txt
+    - [x] 05_Integration.txt
+- [x] Update Documentation (README.md)
+- [ ] Execute TDD Plans
+    - [x] Problems Agent (Verified)
+    - [x] Medications Agent (Verified)
+    - [x] Allergies & Immunizations (Verified)
+    - [x] Master & Integration (Verified)

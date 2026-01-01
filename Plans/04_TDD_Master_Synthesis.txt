@@ -1,0 +1,27 @@
+# TDD Plan: Master Agent & Synthesis
+
+**Context**: Specialized agents are working. Now we need the Master Agent to synthesize and check for safety conflicts.
+
+**Objective**: Implement `MasterAgent` logic for synthesis and cross-checks.
+
+**Instructions**:
+1. **Create Test File**: Create `clinical_summarizer/tests/test_master_synthesis.py`.
+   - **Test Case 1 (Synthesis)**: Check that the final output JSON contains a "master_summary" key with a non-empty string.
+   - **Test Case 2 (Conflict Detection)**: Create a specific synthetic input (or use a new sample `note2_conflict.txt`) where detailed:
+     - Patient has "Penicillin Allergy".
+     - Plan includes "Prescribe Amoxicillin".
+     - **Assertion**: The output JSON `flagged_issues` list MUST contain a warning about the Penicillin/Amoxicillin conflict.
+   - **Test Case 3 (JSON Structure)**: Validate the final output conforms to the full expected schema.
+
+2. **Run Tests (Red)**:
+   - Run `pytest clinical_summarizer/tests/test_master_synthesis.py`.
+
+3. **Implement Logic (Green)**:
+   - Modify `src/agents.py` (Master Agent) to specifically look for "drug-allergy interactions" and "duplicated therapies".
+   - Modify `src/tasks.py` (synthesize_report task) to enforce the check step.
+   - potentially use a `Task(..., context=[output_from_meds, output_from_allergies])` in CrewAI to ensure the master sees the raw data.
+
+4. **Verify**:
+   - Run all tests.
+
+**Definition of Done**: Master agent successfully flags safety issues and produces a valid JSON summary.

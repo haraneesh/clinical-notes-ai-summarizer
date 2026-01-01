@@ -1,0 +1,24 @@
+# TDD Plan: Integration & CLI Robustness
+
+**Context**: All agents passed unit/functional tests. Now verifying the full application pipeline.
+
+**Objective**: Finalize CLI, Error Handling, and Logging.
+
+**Instructions**:
+1. **Create Test File**: Create `clinical_summarizer/tests/test_integration.py`.
+   - **Test Case 1 (Full Run)**: Use `subprocess` to run `python src/main.py --document samples/note1.txt`. Assert exit code 0 and valid JSON output to stdout.
+   - **Test Case 2 (Missing File)**: Run with non-existent file. Assert exit code 1 and error message.
+   - **Test Case 3 (Empty File)**: Run with empty file. Assert graceful handling (no crash, empty summary).
+
+2. **Run Tests (Red)**:
+   - Run `pytest clinical_summarizer/tests/test_integration.py`.
+
+3. **Implement Logic (Green)**:
+   - Refine `src/main.py` error handling blocks.
+   - Add logging (using Python `logging` module) to a file `debug.log`.
+
+4. **Refactor**:
+   - clean up any debug print statements.
+   - Ensure imports are clean.
+
+**Definition of Done**: The application is robust, runnable from CLI, and handles errors gracefully.
