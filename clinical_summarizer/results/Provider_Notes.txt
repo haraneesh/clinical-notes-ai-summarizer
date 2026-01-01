@@ -1,30 +1,19 @@
-**Patient Summary: John Doe**  
-**DOB:** 01/01/1980  
-**Date:** 12/30/2023  
+**HISTORY OF PRESENT ILLNESS:**
 
-**Subjective:**  
-John Doe presents with worsening shortness of breath and wheezing. He reports that he ran out of Albuterol two days ago. He has a history of asthma and type 2 diabetes. His allergies include penicillin (causing a rash) and peanuts (causing anaphylaxis).  
+The patient was recently discharged after experiencing recurrent gastrointestinal (GI) pain. She presented to the emergency room (ER) with complaints of dark stools the previous day, although her stool was normal brown upon presentation. During the examination, she reported lower quadrant abdominal pain. The patient has a history of functional limitations related to breathing difficulties.
 
-**Current Medications:**  
-1. Metformin 500mg BID  
-2. Lisinopril 10mg daily  
-3. Albuterol HFA 90mcg 2 puffs q4h prn (discontinued by the patient)  
+Laboratory results at discharge indicated a glucose level of 112, BUN of 16, creatinine of 1.1, and normal electrolytes. The H. pylori antibody test was pending. The patient's hematocrit levels were noted to be 16% at admission and increased to 29% at discharge. Other lab results included a white blood cell count of 7300, platelet count of 256,000, normal urinalysis, and a urine culture with no growth. Coagulation studies showed an INR of 1.1 and PTT of 40.
 
-**Immunizations:**  
-- Influenza: 10/12/2023  
-- Tdap: 2019  
+A procedure, specifically an appendectomy, was performed during this hospitalization.
 
-**Assessment:**  
-- Acute asthma exacerbation  
-- Uncontrolled type 2 diabetes mellitus  
+**HOSPITAL COURSE:**
 
-**Plan:**  
-1. Administer nebulizer treatment immediately.  
-2. Refill Albuterol prescription.  
-3. Initiate Prednisone 40mg for 5 days.  
-4. Check A1C to assess diabetes control.  
+The patient presented with dark stools and lower left quadrant abdominal pain. Following examination and imaging, she was diagnosed with acute appendicitis and scheduled for an emergent appendectomy. The appendix was successfully removed, and additional consultations were conducted for cardiology and nutrition concerns during her hospitalization. The patient was able to ambulate with well-managed pain and was deemed ready for discharge.
 
----
+**REASON FOR VISIT/CHIEF COMPLAINT:**
 
-**Explanation of Clinical Shifts:**  
-The patient's worsening shortness of breath and wheezing, coupled with the recent discontinuation of Albuterol, indicates an acute asthma exacerbation. The decision to provide nebulizer treatment and refill Albuterol is aimed at addressing the immediate respiratory distress. The addition of Prednisone is a strategic move to reduce inflammation and improve airway function during this exacerbation. Furthermore, the assessment of uncontrolled type 2 diabetes suggests a need for monitoring and potential adjustment of diabetes management, hence the plan to check A1C levels. This comprehensive approach addresses both the acute respiratory issue and the chronic condition of diabetes.
+The primary reason for the patient's visit was the presence of dark stools.
+
+**DISCHARGE PLAN:**
+
+The patient will be discharged with appropriate follow-up care, including management of any ongoing concerns related to her recent surgery and the consultations that were performed during her hospitalization. Further instructions regarding her recovery and any necessary follow-up appointments will be provided.

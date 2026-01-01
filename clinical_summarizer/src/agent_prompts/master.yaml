@@ -15,4 +15,6 @@ task_description: |
   
   CONTEXT:
   {inputs}
-expected_output: "A single, validated JSON object. Return ONLY JSON."
+expected_output: >
+  A single JSON object. DO NOT include any conversational text, headers, or explanations outside the JSON.
+  Format: { "master_summary": "...", "flagged_issues": ["...", "..."] }

@@ -1,23 +1,29 @@
-Based on the information provided for Patient John Doe, here is a summary of his allergies and adverse reactions:
+Based on the provided information, here is a categorized list of patient allergies and adverse reactions:
 
 ### Allergies and Adverse Reactions
 
-1. **Penicillin**
-   - **Type**: Drug Allergy
-   - **Reaction**: Rash (indicating a non-anaphylactic reaction)
+1. **Allergen: Penicillin**
+   - **Reaction:** Nausea
+   - **Severity:** Moderate to severe
+   - **Status:** Active
 
-2. **Peanuts**
-   - **Type**: Food Allergy
-   - **Reaction**: Anaphylaxis (indicating a severe, life-threatening reaction)
+2. **Allergen: Codeine**
+   - **Reaction:** Wheezing
+   - **Severity:** Moderate
+   - **Status:** Active
+
+3. **Allergen: Eggs**
+   - **Reaction:** Hives (Wheal)
+   - **Severity:** Moderate
+   - **Status:** Active
 
 ### Summary of Findings
-- **True Immunologic Allergies**:
-  - **Peanuts**: This is a true allergy with a severe reaction (anaphylaxis).
-  - **Penicillin**: This is also an allergy, but the reaction is less severe (rash), indicating it may not be an anaphylactic response.
+- **Penicillin**: The patient experiences nausea, which is categorized as a moderate to severe reaction.
+- **Codeine**: The patient has a moderate reaction of wheezing.
+- **Eggs**: The patient has a moderate reaction of hives.
 
-- **Intolerances**: There are no indications of food or drug intolerances mentioned in the provided information.
+### Additional Notes
+- The patient has **No Known Drug Allergies (NKDA)**, which is a negative finding indicating no other drug allergies were reported during intake.
+- The allergies to penicillin and codeine are classified as drug allergies, while the allergy to eggs is classified as a food allergy.
 
-- **NKDA (No Known Drug Allergies)**: This is not applicable here as the patient has documented allergies.
-
-### Conclusion
-John Doe has two documented allergies: one to penicillin (with a rash as a reaction) and one to peanuts (with anaphylaxis as a reaction). It is crucial to avoid peanuts and penicillin in his treatment plan to prevent any adverse reactions, especially considering the severity of the peanut allergy.
+This categorization helps in understanding the patient's allergy profile and can guide future medical decisions to prevent anaphylaxis and manage adverse reactions effectively.

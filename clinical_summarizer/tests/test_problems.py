@@ -61,7 +61,7 @@ def test_extract_problems_positive(problems_agent, tasks):
     3. Essential Hypertension - stable.
     """
     
-    task = tasks.extract_problems(problems_agent, text)
+    task = tasks.extract_problems(problems_agent, text, "")
     result = run_single_task(problems_agent, task)
     
     print(f"\nPositive Test Result: {result}")
@@ -82,7 +82,7 @@ def test_extract_problems_negative(problems_agent, tasks):
     """Test Case 3: Healthy patient"""
     text = "Patient is a healthy 25 year old male here for a routine physical exam. No complaints. No past medical history."
     
-    task = tasks.extract_problems(problems_agent, text)
+    task = tasks.extract_problems(problems_agent, text, "")
     result = run_single_task(problems_agent, task)
     
     print(f"\nNegative Test Result: {result}")

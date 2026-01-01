@@ -130,54 +130,43 @@ class ClinicalSummarizer:
             print(f"  ✓ Finished {display_name} (Result saved to {os.path.basename(file_path)})")
             return display_name, result
 
-        # Run specialist extractions in parallel
-        extraction_tasks = [
-            (problems_agent, self.tasks.extract_problems, "problems", "Problems"),
-            (meds_agent, self.tasks.extract_medications, "medications", "Medications"),
-            (allergies_agent, self.tasks.extract_allergies, "allergies", "Allergies"),
-            (imm_agent, self.tasks.extract_immunizations, "immunizations", "Immunizations"),
-            (notes_agent, self.tasks.summarize_notes, "notes", "Provider Notes")
-        ]
-
-        with concurrent.futures.ThreadPoolExecutor() as executor:
+        # Run all extractions
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
             future_to_extraction = {
-                executor.submit(run_task, agent, fn, name, dname): dname 
-                for agent, fn, name, dname in extraction_tasks
+                executor.submit(run_task, problems_agent, self.tasks.extract_problems, 'problems', 'Problems'): 'problems',
+                executor.submit(run_task, meds_agent, self.tasks.extract_medications, 'medications', 'Medications'): 'medications',
+                executor.submit(run_task, allergies_agent, self.tasks.extract_allergies, 'allergies', 'Allergies'): 'allergies',
+                executor.submit(run_task, imm_agent, self.tasks.extract_immunizations, 'immunizations', 'Immunizations'): 'immunizations',
+                executor.submit(run_task, notes_agent, self.tasks.summarize_notes, 'notes', 'Provider Notes'): 'provider_notes'
             }
+            
+            extracted_results = {}
             for future in concurrent.futures.as_completed(future_to_extraction):
+                extraction_key = future_to_extraction[future]
                 try:
-                    name, result = future.result()
+                    name, res = future.result()
+                    extracted_results[extraction_key] = res
                 except Exception as e:
-                    print(f"Error in {future_to_extraction[future]}: {e}")
+                    print(f"Error in {extraction_key}: {e}")
+                    extracted_results[extraction_key] = f"Error: {e}"
 
         print("  - Synthesizing Final Report (Reading from files)...")
         
-        # Manually read back from files for the Master Agent (as requested)
-        file_contents = {}
-        specialists = ["Problems", "Medications", "Allergies", "Immunizations", "Provider_Notes"]
-        for spec in specialists:
-            path = os.path.join(results_dir, f"{spec}.txt")
-            if os.path.exists(path):
-                with open(path, "r") as f:
-                    file_contents[spec] = f.read()
-            else:
-                file_contents[spec] = "N/A (File missing)"
-
         context_str = f"""
         PROBLEM EXTRACTION FILE CONTENT:
-        {file_contents.get('Problems')}
+        {extracted_results.get('problems', 'N/A')}
         
         MEDICATION EXTRACTION FILE CONTENT:
-        {file_contents.get('Medications')}
+        {extracted_results.get('medications', 'N/A')}
         
         ALLERGY EXTRACTION FILE CONTENT:
-        {file_contents.get('Allergies')}
+        {extracted_results.get('allergies', 'N/A')}
         
         IMMUNIZATION EXTRACTION FILE CONTENT:
-        {file_contents.get('Immunizations')}
+        {extracted_results.get('immunizations', 'N/A')}
         
         PROVIDER NOTES SUMMARY FILE CONTENT:
-        {file_contents.get('Provider_Notes')}
+        {extracted_results.get('provider_notes', 'N/A')}
         """
         
         # Final synthesis
@@ -195,20 +184,26 @@ class ClinicalSummarizer:
 
         parsed_summary = self._parse_output(final_result)
         
+        # Merge specialist results into the final JSON for the API/User
+        final_json = {
+            "master_summary": parsed_summary.get("master_summary", ""),
+            "problems": extracted_results.get("problems", ""),
+            "medications": extracted_results.get("medications", ""),
+            "allergies": extracted_results.get("allergies", ""),
+            "immunizations": extracted_results.get("immunizations", ""),
+            "provider_notes": extracted_results.get("provider_notes", ""),
+            "flagged_issues": parsed_summary.get("flagged_issues", [])
+        }
+
         # Save final summary to file
         final_path = os.path.join(results_dir, "final_summary.json")
         with open(final_path, "w") as f:
-            json.dump(parsed_summary, f, indent=2)
+            json.dump(final_json, f, indent=2)
             
         print(f"  ✓ Final summary saved to {os.path.basename(final_path)}")
         
-        return parsed_summary
+        return final_json
 
-    def _parse_output(self, result) -> dict:
-        # Result might be a string containing JSON inside Markdown code blocks
-        clean_result = str(result).strip()
-        
-        # Remove markdown code fences if present
     def _parse_output(self, result) -> dict:
         """
         Attempts to parse JSON from the LLM result. 

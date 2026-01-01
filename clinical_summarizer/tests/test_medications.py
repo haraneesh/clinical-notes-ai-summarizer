@@ -58,7 +58,7 @@ def test_extract_medications_attributes(medications_agent, tasks):
     2. Lisinopril 10mg daily - active
     """
     
-    task = tasks.extract_medications(medications_agent, text)
+    task = tasks.extract_medications(medications_agent, text, "")
     result_str = run_single_task(medications_agent, task)
     
     print(f"\nMeds Test Result: {result_str}")
@@ -93,7 +93,7 @@ def test_extract_medications_status(medications_agent, tasks):
     - Start Amoxicillin 875mg BID.
     """
     
-    task = tasks.extract_medications(medications_agent, text)
+    task = tasks.extract_medications(medications_agent, text, "")
     result_str = run_single_task(medications_agent, task)
     
     # Expect Albuterol -> Discontinued

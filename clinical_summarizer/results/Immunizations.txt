@@ -1,7 +1,17 @@
-### Chronological Record of Vaccinations for John Doe
+Based on the provided information, here is the chronological record of vaccinations and their respective dates:
 
-1. **Tdap**: 2019
-2. **Influenza**: 10/12/2023
+### Vaccination Record
+
+1. **Vaccine:** Influenza virus vaccine, IM  
+   **Date:** September 1, 2014  
+   **Status / Notes:** Completed. Possible flu-like symptoms for three days.
+
+2. **Vaccine:** Tetanus and diphtheria toxoids, IM  
+   **Date:** September 1, 2014  
+   **Status / Notes:** NOT ADMINISTERED (Patient Refused)
 
 ### Summary
-- The patient, John Doe, has received the Tdap vaccine in 2019 and the Influenza vaccine on October 12, 2023. No other vaccines were mentioned in the provided information, and there were no vaccines offered but declined.
+- The only vaccine that was administered is the **Influenza virus vaccine** on **September 1, 2014**.
+- The **Tetanus and diphtheria toxoids** vaccine was offered but declined by the patient, so it is excluded from the final record. 
+
+No additional vaccines were mentioned in the **HISTORY OF PRESENT ILLNESS** or **HOSPITAL CONSULTATIONS** sections.

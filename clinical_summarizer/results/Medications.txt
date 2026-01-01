@@ -1,40 +1,26 @@
-Based on the provided information for Patient John Doe, here is the extraction of current, discontinued, and modified medications, along with the SIG (directions) including route and PRN indications.
+Based on the provided information, here is the extraction of current, discontinued, and modified medications, along with the SIG (directions) including route and PRN indications.
 
-### Current Medications:
-1. **Metformin 500mg**
-   - **Dosage**: 500 mg
-   - **Frequency**: BID (twice daily)
-   - **Route**: Oral
+### Current Medications
+1. **Medication Name:** Ibuprofen 600mg Oral Tablet
+   - **Instructions:** take 1 tablet QID PRN
+   - **Dosage:** 600 MG
+   - **Effective Dates:** Sep-16-2014 - Present
+   - **Status:** Active
 
-2. **Lisinopril 10mg**
-   - **Dosage**: 10 mg
-   - **Frequency**: Daily
-   - **Route**: Oral
+### Discontinued Medications
+- There are no discontinued medications listed in the provided text.
 
-### Discontinued Medications:
-1. **Albuterol HFA 90mcg**
-   - **Dosage**: 90 mcg
-   - **Frequency**: 2 puffs q4h prn (Discontinued by patient effectively)
-   - **Route**: Inhalation
+### Modified Medications
+- There are no modified medications listed in the provided text.
 
-### Modified Medications:
-- There are no medications explicitly noted as 'modified' in the provided information. However, the Albuterol is noted as discontinued by the patient, which indicates a change in its status.
+### SIG (Directions)
+- **Medication:** Ibuprofen 600mg Oral Tablet
+  - **Directions:** take 1 tablet QID PRN
+  - **Route:** Oral
+  - **PRN Indication:** Yes (as indicated by "PRN" in the instructions)
 
-### SIG (Directions):
-1. **Metformin**
-   - **Directions**: Take 500 mg by mouth twice daily.
-
-2. **Lisinopril**
-   - **Directions**: Take 10 mg by mouth once daily.
-
-3. **Albuterol HFA** (discontinued)
-   - **Directions**: Previously, 2 puffs by inhalation every 4 hours as needed (prn).
-
-4. **Prednisone** (new medication added)
-   - **Directions**: Take 40 mg by mouth for 5 days.
-
-### Summary:
-- **Current Medications**: Metformin, Lisinopril
-- **Discontinued Medications**: Albuterol HFA
-- **Modified Medications**: None explicitly noted, but Albuterol is effectively discontinued.
-- **SIG**: Includes routes and PRN indications for current medications.
+### Summary
+- **Current Medication:** Ibuprofen 600mg Oral Tablet (Active)
+- **Discontinued Medications:** None
+- **Modified Medications:** None
+- **SIG:** Take 1 tablet QID PRN, Oral Route, PRN indication present.

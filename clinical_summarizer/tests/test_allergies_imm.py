@@ -59,7 +59,7 @@ def test_extract_allergies(agents, tasks):
     """
     
     agent = agents.allergies_agent()
-    task = tasks.extract_allergies(agent, text)
+    task = tasks.extract_allergies(agent, text, "")
     result_str = run_single_task(agent, task)
     
     print(f"\nAllergies Result: {result_str}")
@@ -92,7 +92,7 @@ def test_extract_immunizations(agents, tasks):
     """
     
     agent = agents.immunizations_agent()
-    task = tasks.extract_immunizations(agent, text)
+    task = tasks.extract_immunizations(agent, text, "")
     result_str = run_single_task(agent, task)
     
     print(f"\nImm Result: {result_str}")
