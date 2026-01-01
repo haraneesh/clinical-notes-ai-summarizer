@@ -1,0 +1,92 @@
+{
+  "patient": {
+    "name": "John Doe",
+    "dob": "1980-01-01",
+    "date": "2023-12-30",
+    "active_problems": [
+      {
+        "problem": "Acute Asthma Exacerbation",
+        "icd10": "J45.901"
+      },
+      {
+        "problem": "Uncontrolled Type 2 Diabetes Mellitus",
+        "icd10": "E11.9"
+      }
+    ],
+    "chronic_problems": [
+      {
+        "problem": "Asthma",
+        "icd10": "J45.909"
+      },
+      {
+        "problem": "Type 2 Diabetes Mellitus",
+        "icd10": "E11.9"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "reaction": "Rash"
+      },
+      {
+        "substance": "Peanuts",
+        "reaction": "Anaphylaxis"
+      }
+    ],
+    "current_medications": [
+      {
+        "name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "BID",
+        "route": "Oral"
+      },
+      {
+        "name": "Lisinopril",
+        "dosage": "10mg",
+        "frequency": "Daily",
+        "route": "Oral"
+      },
+      {
+        "name": "Prednisone",
+        "dosage": "40mg",
+        "frequency": "For 5 days",
+        "route": "Oral"
+      }
+    ],
+    "discontinued_medications": [
+      {
+        "name": "Albuterol HFA",
+        "dosage": "90mcg",
+        "frequency": "2 puffs q4h prn",
+        "status": "Discontinued by patient"
+      }
+    ],
+    "immunizations": [
+      {
+        "vaccine": "Tdap",
+        "date": "2019"
+      },
+      {
+        "vaccine": "Influenza",
+        "date": "2023-10-12"
+      }
+    ],
+    "provider_notes": {
+      "subjective": "Worsening shortness of breath and wheezing; ran out of Albuterol.",
+      "assessment": [
+        "Acute asthma exacerbation",
+        "Uncontrolled type 2 diabetes mellitus"
+      ],
+      "plan": [
+        "Administer nebulizer treatment immediately.",
+        "Refill Albuterol prescription.",
+        "Initiate Prednisone 40mg for 5 days.",
+        "Check A1C to assess diabetes control."
+      ]
+    },
+    "flagged_issues": [
+      "The patient has a history of asthma and is currently experiencing an acute exacerbation. The Albuterol has been discontinued, which may lead to inadequate management of the acute asthma exacerbation. The plan to refill Albuterol is appropriate but should be expedited.",
+      "The addition of Prednisone is appropriate for the acute asthma exacerbation; however, monitoring for potential side effects, especially in the context of diabetes, is essential. The patient's blood glucose levels should be monitored closely during this treatment."
+    ]
+  }
+}

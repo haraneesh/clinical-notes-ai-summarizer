@@ -1,21 +1,23 @@
 from crewai import Agent
 import os
 import yaml
-from llm import AthenaGPTLLM
+from llm import GenericClinicalLLM
 
 def get_llm():
-    # Load config
-    api_key = os.getenv("ATHENA_API_KEY")
-    model_name = os.getenv("ATHENA_MODEL", "gpt-4o-mini-2024-07-18")
+    # Load config from environment
+    api_key = os.getenv("API_KEY")
+    model_name = os.getenv("LLM_MODEL", "gpt-4o-mini")
+    api_url = os.getenv("API_URL", "https://api.example.com/v1/completion")
     
     if not api_key:
-        print("Warning: ATHENA_API_KEY not found. Please check your .env file.")
+        print("Warning: API_KEY not found. Please check your .env file.")
     
-    print(f"🍀 Using AthenaGPT Internal API ({model_name})...")
+    print(f"🍀 Using Clinical LLM API ({model_name})...")
     
-    return AthenaGPTLLM(
+    return GenericClinicalLLM(
         api_key=api_key,
         model=model_name,
+        base_url=api_url,
         temperature=0.0
     )
 

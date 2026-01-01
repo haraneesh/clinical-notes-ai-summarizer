@@ -4,7 +4,7 @@
 The internal AthenaGPT API currently uses `GET` requests for completions. In a `GET` request, the entire prompt (including the clinical document) is appended to the URL.
 - **Limit**: Most web servers limit URLs to ~8KB-16KB.
 - **Our Data**: A typical Discharge Summary XML is **70KB+**.
-- **Result**: The API rejects the request with an `HTTP 414 Request-URI Too Large` error.
+- **Result**: Large clinical documents often cause `HTTP 414 Request-URI Too Large` errors when sent to the internal LLM API via GET requests. To mitigate this, we use a section-based extraction approach to shrink the payload.
 
 ## The Solution: Section-Based Orchestration
 Instead of sending the entire 70KB XML to every agent, we implement a "Surgical Extraction" layer in the orchestrator (`main.py`).

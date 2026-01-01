@@ -6,10 +6,10 @@ from pydantic.v1 import Field #, PrivateAttr
 import requests
 import os
 
-class AthenaGPTLLM(BaseChatModel):
-    model_name: str = Field(default="gpt-4.1-mini-2025-04-14", alias="model")
+class GenericClinicalLLM(BaseChatModel):
+    model_name: str = Field(default="gpt-4o-mini", alias="model")
     api_key: str = Field(default="")
-    base_url: str = Field(default="https://athenagpt-uat.tools.athenahealth.com/api/public/completion")
+    base_url: str = Field(default="https://api.example.com/v1/completion")
     
     # Needs to be a Pydantic model
     def _generate(
@@ -21,7 +21,7 @@ class AthenaGPTLLM(BaseChatModel):
     ) -> ChatResult:
         
         # 1. Parse Messages
-        # Athena API expects 'instructions' (System) and 'message' (User)
+        # API expects 'instructions' (System) and 'message' (User)
         # We need to concatenate history if necessary, but CrewAI agents usually
         # send a System message (role/goal) and a Human message (task).
         
@@ -75,14 +75,14 @@ class AthenaGPTLLM(BaseChatModel):
             content = data.get("data", {}).get("gptResponseContent", "")
             
             if not content:
-                content = "Error: Empty response from Athena API."
+                content = "Error: Empty response from API."
 
         except Exception as e:
-            content = f"Error calling Athena API: {str(e)}"
+            content = f"Error calling API: {str(e)}"
 
         # 5. Return Result
         return ChatResult(generations=[ChatGeneration(message=AIMessage(content=content))])
 
     @property
     def _llm_type(self) -> str:
-        return "athena-gpt"
+        return "generic-clinical-llm"

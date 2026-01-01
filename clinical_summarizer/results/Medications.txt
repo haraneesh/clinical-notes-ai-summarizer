@@ -1,0 +1,40 @@
+Based on the provided information for Patient John Doe, here is the extraction of current, discontinued, and modified medications, along with the SIG (directions) including route and PRN indications.
+
+### Current Medications:
+1. **Metformin 500mg**
+   - **Dosage**: 500 mg
+   - **Frequency**: BID (twice daily)
+   - **Route**: Oral
+
+2. **Lisinopril 10mg**
+   - **Dosage**: 10 mg
+   - **Frequency**: Daily
+   - **Route**: Oral
+
+### Discontinued Medications:
+1. **Albuterol HFA 90mcg**
+   - **Dosage**: 90 mcg
+   - **Frequency**: 2 puffs q4h prn (Discontinued by patient effectively)
+   - **Route**: Inhalation
+
+### Modified Medications:
+- There are no medications explicitly noted as 'modified' in the provided information. However, the Albuterol is noted as discontinued by the patient, which indicates a change in its status.
+
+### SIG (Directions):
+1. **Metformin**
+   - **Directions**: Take 500 mg by mouth twice daily.
+
+2. **Lisinopril**
+   - **Directions**: Take 10 mg by mouth once daily.
+
+3. **Albuterol HFA** (discontinued)
+   - **Directions**: Previously, 2 puffs by inhalation every 4 hours as needed (prn).
+
+4. **Prednisone** (new medication added)
+   - **Directions**: Take 40 mg by mouth for 5 days.
+
+### Summary:
+- **Current Medications**: Metformin, Lisinopril
+- **Discontinued Medications**: Albuterol HFA
+- **Modified Medications**: None explicitly noted, but Albuterol is effectively discontinued.
+- **SIG**: Includes routes and PRN indications for current medications.

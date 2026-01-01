@@ -1,10 +1,10 @@
-# Clinical Aggregator Multi-Agent System 🏥
+# CAMS: Clinical Aggregator Multi-Agent System 🏥
 
 A robust multi-agent system for summarizing clinical documents using **CrewAI** and **Internal AthenaGPT API**.
 
 ## Architecture
 - **Framework**: CrewAI
-- **LLM**: Custom `AthenaGPTLLM` wrapper for internal API (`/api/public/completion`).
+- **LLM**: Custom `GenericClinicalLLM` wrapper for internal API.
 - **Agents**:
   - `ProblemsAgent`
   - `MedicationsAgent`
@@ -35,8 +35,9 @@ A robust multi-agent system for summarizing clinical documents using **CrewAI** 
    
    Ensure `.env` contains:
    ```
-   ATHENA_API_KEY=your_key_here
-   ATHENA_MODEL=gpt-4o-mini-2024-07-18
+   API_KEY=your_key_here
+   LLM_MODEL=gpt-4o-mini
+   API_URL=https://api.example.com/v1/completion
    ```
 
 ## Usage
