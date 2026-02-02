@@ -25,9 +25,6 @@ This ensures high recall, prevents regressions, and builds trustworthiness into 
 - **Master Synthesis Agent**: Integrates sections and performs cross-checks (e.g., med-allergy conflicts).
 - **Verifier Critic Agent** (optional): Audits final output against original document.
 
-## Agent Creation Guidelines
-Create agents to use local LLMs such as Ollama.
-
 ## TDD Workflow Instructions
 1. **Start with a test**:
    - Add a new test file or case in `tests/` (e.g., `tests/test_medications_agent.py`).

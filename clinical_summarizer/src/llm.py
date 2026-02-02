@@ -7,7 +7,7 @@ import requests
 import os
 
 class GenericClinicalLLM(BaseChatModel):
-    model_name: str = Field(default="gpt-4o-mini", alias="model")
+    model: str = Field(default="gpt-4o-mini")
     api_key: str = Field(default="")
     base_url: str = Field(default="https://api.example.com/v1/completion")
     
@@ -51,7 +51,7 @@ class GenericClinicalLLM(BaseChatModel):
         }
         
         params = {
-            "model": self.model_name,
+            "model": self.model,
             "instructions": instructions,
             "message": final_message,
             "temperature": kwargs.get("temperature", 0.0)

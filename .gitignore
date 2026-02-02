@@ -19,6 +19,8 @@ htmlcov/
 
 # Project Specific
 *.log
+clinical_summarizer/.venv.bak/
+frontend/uploads/
 
 # IDEs
 .vscode/

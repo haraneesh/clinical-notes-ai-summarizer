@@ -230,7 +230,23 @@ class ClinicalSummarizer:
         
         # 4. Final Parse
         try:
-            return json.loads(clean_result)
+            parsed = json.loads(clean_result)
+            if isinstance(parsed, dict):
+                flagged = parsed.get("flagged_issues")
+                if isinstance(flagged, list):
+                    normalized = []
+                    for item in flagged:
+                        if isinstance(item, str):
+                            normalized.append({"issue": item})
+                        else:
+                            normalized.append(item)
+                    parsed["flagged_issues"] = normalized
+
+                master_summary = parsed.get("master_summary")
+                if not (isinstance(master_summary, str) and master_summary.strip()):
+                    parsed["master_summary"] = str(result).strip()
+
+            return parsed
         except json.JSONDecodeError:
             # If it's just raw text, wrap it in a structure
             return {
@@ -239,7 +255,7 @@ class ClinicalSummarizer:
                 "medications": [], 
                 "allergies": [], 
                 "immunizations": [],
-                "flagged_issues": [{"warning": "Summary returned as text, not JSON"}]
+                "flagged_issues": [{"issue": "Summary returned as text, not JSON"}]
             }
 
 def main():

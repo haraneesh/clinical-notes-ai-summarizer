@@ -1,0 +1,21 @@
+installation:
+  version: 6.0.0-Beta.4
+  installDate: 2026-01-30T03:28:02.310Z
+  lastUpdated: 2026-01-30T03:28:02.310Z
+modules:
+  - name: core
+    version: 6.0.0-Beta.4
+    installDate: 2026-01-30T03:28:02.310Z
+    lastUpdated: 2026-01-30T03:28:02.310Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.0.0-Beta.4
+    installDate: 2026-01-30T03:28:02.294Z
+    lastUpdated: 2026-01-30T03:28:02.310Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+ides:
+  - windsurf

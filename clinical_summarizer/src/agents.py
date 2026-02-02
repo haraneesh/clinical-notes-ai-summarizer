@@ -6,7 +6,8 @@ from llm import GenericClinicalLLM
 def get_llm():
     # Load config from environment
     api_key = os.getenv("API_KEY")
-    model_name = os.getenv("LLM_MODEL", "gpt-4o-mini")
+    model_name_raw = os.getenv("LLM_MODEL")
+    model_name = model_name_raw.strip() if model_name_raw else "gpt-4o-mini"
     api_url = os.getenv("API_URL", "https://api.example.com/v1/completion")
     
     if not api_key:

@@ -1,6 +1,10 @@
 crewai
-langchain-ollama
 python-dotenv
 pytest
 pydantic
 PyYAML
+langchain-core
+requests
+celery
+redis
+psycopg2-binary
