@@ -48,6 +48,12 @@ Summarize a sample clinical note:
 python src/main.py --document samples/note1.txt
 ```
 
+### Run TAO Web Agent
+Run a simple Thought-Act-Observe (TAO) web agent using the same internal AthenaGPT API credentials in `.env`:
+```bash
+python src/tao_agent.py --query "What are the key contraindications for ibuprofen?" --show-trace
+```
+
 ### Run Tests (Regression)
 Execute the full regression suite to ensure system stability. This **must** be run after any code alteration:
 ```bash
